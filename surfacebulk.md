@@ -3,6 +3,8 @@ We solve the following system, which describes a coupled volume-surface reaction
   <img src="http://mathurl.com/ja7jvmn.png" />
 </p>
 L is the concentration of a substance in the volume (e.g. of a biological cell) and l is the concentration on the surface.
+
+The implementation can be found in [surfacebulk.py](https://github.com/schruste/ngsapps/blob/master/surfacebulk.py):
 ```python
 from ngsolve import *
 from netgen.geom2d import MakeCircle
